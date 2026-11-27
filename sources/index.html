@@ -99,5 +99,6 @@ $('srcs').innerHTML = window.SOURCES.map(s => `<div class="srcrow reveal in" id=
 $('checked').innerHTML = `Sources last checked ${window.CHECKED}. NASA pages change, so dates and numbers here can age. Every figure on the site is also available as <a href="../assets/moonbase-data.json" download>JSON</a> or <a href="../assets/moonbase-data.csv" download>CSV</a>.`;
 $('unread').innerHTML = window.UNREAD.map(s => `<div class="srcrow"><div class="tg">—</div><div><h3>${s.title}</h3><p>${s.why}</p></div></div>`).join('');
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

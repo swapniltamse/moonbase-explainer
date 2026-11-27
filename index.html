@@ -820,5 +820,6 @@ const qp = parseInt(new URLSearchParams(location.search).get('phase'), 10);
 setPhase(qp >= 1 && qp <= 3 ? qp - 1 : 0, true);
 document.getElementById('theme-toggle').addEventListener('click', () => setPhase(phase, true));
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

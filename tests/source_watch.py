@@ -6,7 +6,7 @@ import re, sys, html, urllib.request
 WATCH = {
     'https://www.nasa.gov/moonbase-phases/': ['Now–2029', '2029-2032', '2032-Beyond', 'Altus-1 is the first satellite'],
     'https://www.nasa.gov/moonbase-systems/': ['five-satellite orbital relay constellation', 'second provider constellation'],
-    'https://www.nasa.gov/humans-in-space/artemis/': ['Demonstration mission in low Earth orbit', 'first Artemis lunar landing for 2028'],
+    'https://www.nasa.gov/humans-in-space/artemis/': ['demonstration mission in low Earth orbit', 'first crewed Moon landing under the Artemis program will take place in 2028'],
 }
 
 def text(url):

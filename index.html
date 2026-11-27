@@ -134,7 +134,7 @@
         <h3>Crew on the Moon <span class="ref ug" title="Moon Base User's Guide, page 4">UG 4</span></h3>
         <div class="tl" id="crewtl"></div>
         <div class="tl cal" style="margin-top:22px" id="artemis"></div>
-        <div class="note">Artemis schedule from NASA's Artemis page, read September 22, 2026 <span class="ref ug">WEB</span>. The Ignition fact sheet describes Phase 3 as “up to 38 tons of cargo per year” <span class="ref ug">FS</span>, a yearly rate beside the guide's phase total.</div>
+        <div class="note">Artemis schedule from NASA's Artemis page, read November 27, 2026 (page updated November 19, 2026) <span class="ref ug">WEB</span>. The Ignition fact sheet describes Phase 3 as “up to 38 tons of cargo per year” <span class="ref ug">FS</span>, a yearly rate beside the guide's phase total.</div>
       </div>
     </div>
   </div>
@@ -386,8 +386,8 @@ onPhase((p, i) => {
 });
 $('artemis').innerHTML = [
   ['Artemis II · April 2026', 'Crew flew around the Moon, about 10 days.'],
-  ['Artemis III · 2027', 'Demonstration in low Earth orbit to evaluate the commercial landers.'],
-  ['Artemis IV · 2028', 'Target for the first Artemis lunar landing. NASA then plans one mission a year.']
+  ['Artemis III · 2027', 'Crewed demonstration in low Earth orbit to test rendezvous and docking.'],
+  ['Artemis IV · 2028', 'First crewed Moon landing of the Artemis program. NASA lists Artemis V, the second landing, for 2028 too.']
 ].map(([h, d]) => `<div class="on"><b>${h}</b>${d}</div>`).join('');
 $('ctargets').innerHTML = G.commsTargets.map(c => `<li>${c}</li>`).join('');
 $('netch').innerHTML = G.netChallenges.map(c => `<div><b>${c.k}</b><span>${c.d}</span></div>`).join('');

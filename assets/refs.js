@@ -5,7 +5,7 @@
    Forward Signal standard · ADD Moon to Mars Architecture Definition Doc Rev C
    · FS Ignition "Building the Moon Base" fact sheet · WEB nasa.gov pages. */
 /* When every source link and quoted figure was last re-checked. */
-window.CHECKED = "September 24, 2026";
+window.CHECKED = "November 27, 2026";
 
 window.SOURCES = [
   { tag: "T", title: "Lunar Communications, PNT and Observability Industry Demand Signal", org: "NASA SCaN", date: "August 28, 2026",
@@ -72,7 +72,7 @@ window.CONFLICTS = [
     site: "Not a contradiction in time, but worth knowing: the standard for it is not written yet." },
   { k: "Which Artemis lands first",
     a: "Artemis III is widely remembered as the planned first landing (general knowledge, not from these sources).",
-    b: "NASA's Artemis page: Artemis III is now a 2027 demonstration in low Earth orbit; Artemis IV targets the first landing in 2028.",
+    b: "NASA's Artemis page (updated November 19, 2026): Artemis III is a 2027 crewed demonstration in low Earth orbit; Artemis IV is the first crewed landing, in 2028.",
     site: "Follows the current Artemis page." },
   { k: "Ka-band or K-band",
     a: "SCaN, SRD and ADD say Ka-band.",
